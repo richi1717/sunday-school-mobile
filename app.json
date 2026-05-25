@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Sunday School Notes",
+    "slug": "sunday-school-notes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dorafamilylife.sundayschool"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7c3aed"
+      },
+      "package": "com.dorafamilylife.sundayschool"
+    }
+  }
+}
